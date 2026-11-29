@@ -1,12 +1,14 @@
 import "./css/App.css"
-import Ratations from "./components/Count-Rotation";
+import DiceClick from "./components/Dice-Click";
+import CountAttempts from "./components/Attempts";
 
 export function App() {
 
-  return(
-    <div className="dice">
-      <Ratations />
-    </div>
+  return (
+    <>
+      <CountAttempts />
+      <DiceClick />
+    </>
   )
 
 }
